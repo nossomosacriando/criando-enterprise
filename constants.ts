@@ -30,5 +30,12 @@ export const PRODUCTS: Product[] = [
     playStore: 'https://play.google.com/store/apps/details?id=com.nomerge.englishappgame',
     coCreatorLink: 'https://inativestudio.com',
     policyPage: 'politica-harvest-words'
+  },
+  {
+    id: 'lime-verso',
+    name: 'LimeVerso: O Universo dos Slimes',
+    description: 'Adote um slime que fala, sente e evolui com você. No LimeVerso, seu Lime conversa por voz, atende quando você chama pelo nome e tem humor, fome e energia próprios. Explore quatro mundos 3D — Playground, Campo, Cidade Prude e Cidade Lazar —, divirta-se em sete minijogos como Pescaria, Pula-Carros e Super Velha, e acompanhe a evolução de Bebê a Ultra. Ganhe Essência brincando, visite a loja e monte o visual com chapéus, óculos, pets e até um carro voador. Um bichinho virtual de nova geração para todas as idades.',
+    images: ASSETS.products.limeVerso,
+    comingSoon: true
   }
 ];

@@ -59,7 +59,7 @@ export const AboutFeature = () => {
               
               <div className="prose prose-xl text-gray-700 space-y-8 leading-relaxed font-light">
                 <p>
-                  Na <strong className="text-gray-900 font-black tracking-tight">Criando</strong>, acreditamos que códigos são apenas lines vazias se não houver um propósito estratégico por trás deles. Fundada em 2022, a empresa consolidou-se a partir da sinergia profissional entre <strong className="text-gray-900 font-bold">Carlos Santana</strong> e <strong className="text-gray-900 font-bold">Willian Gonçalves</strong>, com a missão de converter tecnologia bruta em soluções que geram valor e impacto real.
+                  Na <strong className="text-gray-900 font-black tracking-tight">Criando</strong>, acreditamos que códigos são apenas lines vazias se não houver um propósito estratégico por trás deles. Fundada em 2022, a empresa consolidou-se a partir da sinergia profissional entre <strong className="text-gray-900 font-bold">Carlos Santana</strong>, <strong className="text-gray-900 font-bold">Willian Gonçalves</strong> e <strong className="text-gray-900 font-bold">Davi Batista Silveira</strong>, com a missão de converter tecnologia bruta em soluções que geram valor e impacto real.
                 </p>
                 
                 <p className="italic text-xl text-gray-400 border-l-4 border-blue-600 pl-6 py-2">

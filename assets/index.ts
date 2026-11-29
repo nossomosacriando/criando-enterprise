@@ -57,6 +57,15 @@ const toResponsiveSlides = (
     });
 };
 
+/**
+ * Products - LimeVerso
+ * Arquivos: lime-verso-{slide}-{largura}.webp (retrato 9:16: 720 e 1080)
+ */
+const limeVersoPortrait = import.meta.glob<string>(
+  './products/lime-verso/*.webp',
+  { eager: true, import: 'default' }
+);
+
 /* Products - Harvest Words */
 import harvest1 from '../assets/products/harvest-words/harvest-1.png';
 import harvest2 from '../assets/products/harvest-words/harvest-2.png';
@@ -100,5 +109,12 @@ export const ASSETS = {
       harvest6,
       harvest7,
     ],
+
+    // Mesmo card em retrato do O Leitor (até 420px)
+    limeVerso: toResponsiveSlides(
+      limeVersoPortrait,
+      1080,
+      '(max-width: 467px) calc(100vw - 48px), 420px'
+    ),
   },
 };

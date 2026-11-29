@@ -5,6 +5,7 @@ import {
   ShieldCheck,
   ChevronRight,
   ExternalLink,
+  Clock,
 } from 'lucide-react';
 
 import { Carousel } from '../components/Carousel';
@@ -147,6 +148,25 @@ export const ProductsFeature = ({ onNavigate }: ProductsFeatureProps) => {
                     </a>
                   )}
 
+                  {product.comingSoon && (
+                    <div
+                      aria-label="Em breve nas lojas"
+                      className="w-full sm:w-auto sm:min-w-[240px] px-8 py-5 bg-gradient-to-br from-zinc-800 via-zinc-900 to-black text-white border border-white/10 rounded-3xl font-bold flex items-center gap-5 shadow-xl cursor-default"
+                    >
+                      <div className="w-14 h-14 bg-lime-500/20 text-lime-400 rounded-2xl flex items-center justify-center shrink-0">
+                        <Clock size={26} />
+                      </div>
+                      <div className="text-left leading-tight">
+                        <p className="text-[9px] uppercase opacity-50 font-black tracking-[0.2em] mb-1">
+                          Nas lojas de apps
+                        </p>
+                        <p className="text-lg font-black tracking-tight">
+                          (Em Breve)
+                        </p>
+                      </div>
+                    </div>
+                  )}
+
                   {product.coCreatorLink && (
                     <a
                       href={product.coCreatorLink}
@@ -170,16 +190,18 @@ export const ProductsFeature = ({ onNavigate }: ProductsFeatureProps) => {
                 </div>
 
                 {/* Secondary Action */}
-                <button
-                  onClick={() => onNavigate(product.policyPage)}
-                  className="flex items-center gap-4 text-gray-400 font-black uppercase text-[10px] tracking-[0.4em] hover:text-blue-600 transition-all group/policy"
-                >
-                  <ShieldCheck size={18} />
-                  <span className="border-b border-transparent group-hover/policy:border-blue-600/30 pb-1">
-                    Política de Privacidade
-                  </span>
-                  <ChevronRight size={14} />
-                </button>
+                {product.policyPage && (
+                  <button
+                    onClick={() => onNavigate(product.policyPage!)}
+                    className="flex items-center gap-4 text-gray-400 font-black uppercase text-[10px] tracking-[0.4em] hover:text-blue-600 transition-all group/policy"
+                  >
+                    <ShieldCheck size={18} />
+                    <span className="border-b border-transparent group-hover/policy:border-blue-600/30 pb-1">
+                      Política de Privacidade
+                    </span>
+                    <ChevronRight size={14} />
+                  </button>
+                )}
               </div>
             </motion.article>
           ))}

@@ -73,10 +73,15 @@ export interface Product {
   coCreatorLink?: string;
 
   /**
-   * Página de política vinculada ao produto
-   * Deve apontar para um Page válido
+   * Produto ainda não lançado: exibe o selo "Em Breve" no lugar dos links das lojas
    */
-  policyPage: Page;
+  comingSoon?: boolean;
+
+  /**
+   * Página de política vinculada ao produto
+   * Deve apontar para um Page válido (opcional para produtos ainda não lançados)
+   */
+  policyPage?: Page;
 }
 
 /**
